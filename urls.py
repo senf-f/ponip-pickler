@@ -27,4 +27,6 @@ urls = ["https://ponip.fina.hr/ocevidnik-web/predmet_prodaje/0151526b-067c-4cb6-
         "https://ponip.fina.hr/ocevidnik-web/predmet_prodaje/b14e8e84-ae79-4b42-99d4-7173d53f5c60", 
         "https://ponip.fina.hr/ocevidnik-web/predmet_prodaje/59f57ac4-01a3-49be-899b-b4b76d37e859", 
         "https://ponip.fina.hr/ocevidnik-web/predmet_prodaje/6babfa6f-7a5f-400e-8209-1fa8cb13849d", 
-        "https://ponip.fina.hr/ocevidnik-web/predmet_prodaje/a2723e2c-2abb-41a8-8b2b-964c4c58790a"]
+        "https://ponip.fina.hr/ocevidnik-web/predmet_prodaje/a2723e2c-2abb-41a8-8b2b-964c4c58790a",
+
+"https://ponip.fina.hr/ocevidnik-web/predmet_prodaje/8fd2acdc-c7dd-4c5a-8b75-aabd746340fb"]
